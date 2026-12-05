@@ -1,0 +1,14 @@
+{
+  "name": "Oniko Studio Private",
+  "image": "mcr.microsoft.com/devcontainers/python:1-3.12-bookworm",
+  "forwardPorts": [
+    8000
+  ],
+  "portsAttributes": {
+    "8000": {
+      "label": "Oniko Studio (private)",
+      "onAutoForward": "notify"
+    }
+  },
+  "postStartCommand": "nohup python3 serve.py > /tmp/oniko-studio.log 2>&1 < /dev/null &"
+}
