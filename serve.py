@@ -3,7 +3,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent
-PAGES = {"/": "easy.html", "/easy.html": "easy.html", "/advanced": "index.html", "/index.html": "index.html"}
+PAGES = {"/": "index.html", "/easy.html": "easy.html", "/advanced": "advanced.html", "/advanced.html": "advanced.html", "/index.html": "index.html"}
 
 class Handler(BaseHTTPRequestHandler):
     def send_page(self, body=True):
