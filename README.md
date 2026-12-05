@@ -22,3 +22,6 @@ V1 animează cadre statice cu mișcări de cameră și efecte. Nu este încă un
 
 ## Dezvoltare locală
 Python 3: python3 serve.py, apoi http://localhost:8000. Nu publica portul pe internet fără autentificare.
+
+## Easy Studio (pagina principală)
+Editor simplificat, optimizat pentru telefon. Scenă demo inclusă, decoruri și personaje pe straturi, preseturi de mișcare (deplasare, săritură, alunecare, dans), text, audio separat și export local. Pentru lip-sync aproximativ încarcă două PNG-uri transparente identice ca poziție, cu gura deschisă și închisă; schimbarea se face după intensitatea vocii, nu foneme. Editorul original rămâne la /advanced. Proiectele JSON Easy și Advanced au formate diferite. Nicio generare AI sau găzduire publică nu este activată.
